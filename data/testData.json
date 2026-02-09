@@ -1,0 +1,10 @@
+{
+  "searchTerms": {
+    "complete": "iphone 15",
+    "partial": "iphone",
+    "filter": "notebook"
+  },
+  "urls": {
+    "login": "/login"
+  }
+}
